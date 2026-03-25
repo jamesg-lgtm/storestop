@@ -1,0 +1,151 @@
+{
+  "project_info": {
+    "project_number": "1017221772890",
+    "firebase_url": "https://live-app-27c4c-default-rtdb.firebaseio.com",
+    "project_id": "live-app-27c4c",
+    "storage_bucket": "live-app-27c4c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017221772890:android:3863d3ecc3cf5f0e088a63",
+        "android_client_info": {
+          "package_name": "com.pakmovie.house"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1017221772890-bvrh4q6u0g9bube07j0fsm8v8l2h10va.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pakmovie.house",
+            "certificate_hash": "2cbab426a8adb0b95961a16a3aef79ff0ba7078e"
+          }
+        },
+        {
+          "client_id": "1017221772890-cpga9n1vhkkgird5fpl8nh2687gioiq6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.pakmovie.house",
+            "certificate_hash": "9bbb3186b2189ef16d8f272bdab59362c395cbb4"
+          }
+        },
+        {
+          "client_id": "1017221772890-upbrh50h5df51tjjcdnq9s9sl0qtfm52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEENCx4XY9qVobABEswRyae3tzIZOUJLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1017221772890-68i78ktfd6bie6pbtujnml38811303dg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1017221772890-9k3nt49t6qn3qrbu082u8jn0lcu58uai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.storestop.driver"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017221772890:android:67c2b106bb83cdc2088a63",
+        "android_client_info": {
+          "package_name": "com.storestop.customer"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1017221772890-3fd4e8s8ich5m2cb03imhvu79ua691qa.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.storestop.customer",
+            "certificate_hash": "395ad8751404500195e7c1f6a11f2c2a1d063a6b"
+          }
+        },
+        {
+          "client_id": "1017221772890-upbrh50h5df51tjjcdnq9s9sl0qtfm52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEENCx4XY9qVobABEswRyae3tzIZOUJLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1017221772890-68i78ktfd6bie6pbtujnml38811303dg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1017221772890-9k3nt49t6qn3qrbu082u8jn0lcu58uai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.storestop.driver"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1017221772890:android:f63f56a9c9dee2f6088a63",
+        "android_client_info": {
+          "package_name": "com.storestop.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1017221772890-5ekngn9m8b3duvbfpntuia5npl2tq4hv.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.storestop.driver",
+            "certificate_hash": "395ad8751404500195e7c1f6a11f2c2a1d063a6b"
+          }
+        },
+        {
+          "client_id": "1017221772890-upbrh50h5df51tjjcdnq9s9sl0qtfm52.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAEENCx4XY9qVobABEswRyae3tzIZOUJLE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1017221772890-68i78ktfd6bie6pbtujnml38811303dg.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1017221772890-9k3nt49t6qn3qrbu082u8jn0lcu58uai.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.storestop.driver"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
